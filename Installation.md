@@ -10,7 +10,7 @@ cd BSU/bsu-install
 
 OR
 
-Method 2(Updated less often but the repository is included)
+Method 2(Updated less often but is more stable)
 
 Download the .run file from GitHub Releases
 
