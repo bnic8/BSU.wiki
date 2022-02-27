@@ -4,4 +4,4 @@ Brawl Stats + Chance Calculator
 
 **Upcoming Features:**
 
-Upcoming features are listed on [this page, click on the highest version number to see the latest features (eg.V7 not V6)](https://github.com/peanutbuttermurmite/BSU/projects)
+Upcoming features are listed on [this page, click on the project BSU with the version number after it](https://github.com/peanutbuttermurmite/BSU/projects)
