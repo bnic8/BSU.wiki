@@ -5,4 +5,5 @@ The following linux distributions are supported by BSU:
 * OpenSuse
 * Arch Linux
 * Fedora
+
 Windows + browser support is on its way.
