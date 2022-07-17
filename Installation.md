@@ -17,3 +17,18 @@ Download the .run file from GitHub Releases
 chmod a+x *.run
 
 ./*.run
+
+OR
+
+Method 3(For users without root)
+First install git:
+Guide on installing Git without root:
+[Click here](https://davidburgos.blog/install-git-without-sudo-root-grants/)
+Then follow method 1 but don't use sudo
+
+
+
+
+
+
+
