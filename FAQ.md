@@ -12,7 +12,7 @@ Go to [this website](https://developer.brawlstars.com/#/register) to register an
 
 How do I add my API token?
 
-Add a .env file with the following contents:
+Add a .env file with the following contents (where YOUR_API_TOKEN is your API token):
 ```
 BRAWL_TOKEN="YOUR_API_TOKEN"
 ```
