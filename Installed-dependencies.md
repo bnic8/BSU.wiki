@@ -6,6 +6,6 @@ Python packages:
 
 Misc. packages:
 * git
-*whiptail
-*which
-*bash
+* whiptail
+* which
+* bash
