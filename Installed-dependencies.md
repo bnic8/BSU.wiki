@@ -1,4 +1,4 @@
-#  INSTALLED packages are installed through the installer script and REQUIRED packages should be installed by the user beforehand.
+INSTALLED packages are installed through the installer script and REQUIRED packages should be installed by the user beforehand.
 Python packages:
 
 * PySimpleGUI INSTALLED
