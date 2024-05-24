@@ -1,4 +1,4 @@
-# **These dependencies are either installed by the installer or required **
+# * These dependencies are either installed by the installer or required *
 
 Python packages:
 
