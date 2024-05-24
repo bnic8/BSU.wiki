@@ -1,4 +1,5 @@
-### _INSTALLED packages are installed through the installer script but REQUIRED packages should be installed by the user beforehand._
+_INSTALLED packages are installed through the installer script but REQUIRED packages should be installed by the user beforehand._
+bob
 
 Python packages:
 * PySimpleGUI INSTALLED
