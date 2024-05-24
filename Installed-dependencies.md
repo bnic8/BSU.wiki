@@ -1,4 +1,4 @@
-#  These dependencies are either installed by the installer or required 
+#  INSTALLED packages are installed through the installer script and REQUIRED packages should be installed by the user beforehand.
 Python packages:
 
 * PySimpleGUI INSTALLED
