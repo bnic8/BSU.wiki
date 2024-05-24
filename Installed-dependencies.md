@@ -1,12 +1,12 @@
 Python packages:
 
-* * * PySimpleGUI
-* * * pandas
-* * * brawlstats
+*PySimpleGUI
+*pandas
+*brawlstats
 
 Misc. packages:
 
-* * * git
-* * * whiptail
-* * * which
-* * * bash
+*git
+*whiptail
+*which
+*bash
