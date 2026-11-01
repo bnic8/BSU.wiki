@@ -2,7 +2,7 @@ INSTALL:
 
 Method 1(Updated most frequently but requires cloning the repository)
 
-git clone https://github.com/peanutbuttermurmite/BSU.git
+git clone https://github.com/bnic8/BSU.git
 
 cd BSU/bsu-install
 
